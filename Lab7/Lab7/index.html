@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alsyna Fhmi — Visual & Digital Studio</title>
+    <!-- Fon Google (Playfair Display & Plus Jakarta Sans) -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- CSS Luaran -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 3. Side Navigation (Floating Capsule di Sebelah Kanan) -->
+    <aside class="floating-nav" aria-label="Side Navigation">
+        <a href="#utama" title="Utama">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+            <span>Utama</span>
+        </a>
+        <a href="#galeri" title="Galeri">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+            <span>Galeri</span>
+        </a>
+        <a href="#profil" title="Profil">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <span>Profil</span>
+        </a>
+        <a href="#kemahiran" title="Tahap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+            <span>Tahap</span>
+        </a>
+        <a href="#soalan" title="Info">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+            <span>Info</span>
+        </a>
+        <a href="#akses" title="Akses">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            <span>Akses</span>
+        </a>
+    </aside>
+
+    <div class="page-wrapper">
+
+        <!-- 1. Hero Header Tanpa Gambar Latar -->
+        <header id="utama" class="banner-hero">
+            <div class="glass-caption">
+                <span class="badge-tag">PORTFOLIO & KARYA DIGITAL</span>
+                <h1>Alsyna Fhmi</h1>
+                <p>Merakam perspektif seni, reka bentuk antaramuka moden, dan penceritaan visual yang bermakna.</p>
+            </div>
+        </header>
+
+        <!-- Susunan Grid 2 Kolum untuk Bahagian Tengah -->
+        <div class="editorial-grid">
+
+            <!-- 5. Profile Card (Bingkai Arch / Melengkung) -->
+            <section id="profil" class="card-block arch-card">
+                <div class="arch-frame">
+                    <img src="Alsyna.jpeg" alt="Foto Alsyna Fhmi">
+                </div>
+                <h2>Alsyna Fhmi</h2>
+                <p class="role-label">Pereka Web & Jurugambar Kreatif</p>
+                <p class="bio-text">Menghasilkan pengalaman web yang bersih, responsif, dan mempunyai identiti visual tersendiri.</p>
+                <div class="social-strip">
+                    <a href="#" aria-label="Instagram" title="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Portfolio" title="Portfolio">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="GitHub" title="GitHub">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                        </svg>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 4. Automatic Slideshow -->
+            <section id="galeri" class="card-block gallery-block">
+                <div class="section-heading">
+                    <h2>Koleksi Pilihan</h2>
+                    <span id="slide-counter">01 / 03</span>
+                </div>
+                <div class="carousel-box">
+                    <div class="carousel-item active-slide">
+                        <img src="senibina.jpg" alt="Karya Seni Bina">
+                        <div class="slide-label">Siri 01 — Harmoni Seni Bina</div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="kota.jpg" alt="Karya Jalanan">
+                        <div class="slide-label">Siri 02 — Perspektif Kota</div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="botani.jpg" alt="Karya Alam">
+                        <div class="slide-label">Siri 03 — Nuansa Botani</div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+         <!-- 6. Progress Bar & 7. Collapsible Section -->
+        <div class="editorial-grid">
+
+            <!-- 6. Progress Bar -->
+            <section id="kemahiran" class="card-block">
+                <h2>Pencapaian & Kemahiran</h2>
+                <p class="sub-desc">Status semasa pembangunan projek dan penguasaan teknikal.</p>
+
+                <div class="meter-group">
+                    <div class="meter-info">
+                        <span>Reka Bentuk UI & CSS3</span>
+                        <span class="percent-text" id="text-ui">92%</span>
+                    </div>
+                    <div class="meter-track">
+                        <div class="meter-fill" style="width: 92%;" data-level="92" data-label="text-ui"></div>
+                    </div>
+                </div>
+
+                <div class="meter-group">
+                    <div class="meter-info">
+                        <span>Interaktiviti JavaScript</span>
+                        <span class="percent-text" id="text-js">85%</span>
+                    </div>
+                    <div class="meter-track">
+                        <div class="meter-fill" style="width: 85%;" data-level="85" data-label="text-js"></div>
+                    </div>
+                </div>
+
+                <div class="meter-group">
+                    <div class="meter-info">
+                        <span>Penyuntingan Visual</span>
+                        <span class="percent-text" id="text-vis">88%</span>
+                    </div>
+                    <div class="meter-track">
+                        <div class="meter-fill" style="width: 88%;" data-level="88" data-label="text-vis"></div>
+                    </div>
+                </div>
+
+                <button type="button" class="btn-outline" id="replayMeterBtn">Kemas Kini Status</button>
+            </section>
+
+            <!-- 7. Collapsible Section -->
+            <section id="soalan" class="card-block">
+                <h2>Maklumat & Soalan Lazim</h2>
+                <p class="sub-desc">Klik pada tajuk di bawah untuk melihat perincian perkhidmatan.</p>
+
+                <button type="button" class="accordion-trigger">
+                    <span>Apakah fokus utama studio ini?</span>
+                    <span class="acc-symbol">+</span>
+                </button>
+                <div class="accordion-panel">
+                    <p>Kami memfokuskan kepada pembangunan laman web portfolio yang responsif, identiti visual jenama, serta fotografi seni bina dan gaya hidup.</p>
+                </div>
+
+                <button type="button" class="accordion-trigger">
+                    <span>Bagaimanakah proses tempahan sesi dijalankan?</span>
+                    <span class="acc-symbol">+</span>
+                </button>
+                <div class="accordion-panel">
+                    <p>Klien boleh mendaftar masuk melalui ruang akses di bawah untuk memilih tarikh konsultasi dan memuat naik rujukan konsep projek.</p>
+                </div>
+
+                <button type="button" class="accordion-trigger">
+                    <span>Adakah fail sumber reka bentuk disediakan?</span>
+                    <span class="acc-symbol">+</span>
+                </button>
+                <div class="accordion-panel">
+                    <p>Ya, setiap projek yang selesai akan disertakan bersama fail sumber penuh serta dokumentasi panduan penggunaan.</p>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- 2. Form on Image -->
+        <section id="akses" class="form-showcase">
+            <div class="form-card-overlay">
+                <h2>Akses Ruang Klien</h2>
+                <p>Sila log masuk untuk menyemak status projek dan galeri peribadi anda.</p>
+                <form id="clientAccessForm">
+                    <div class="input-field">
+                        <label for="userEmail">Alamat E-mel</label>
+                        <input type="email" id="userEmail" placeholder="nama@contoh.com" required>
+                    </div>
+                    <div class="input-field">
+                        <label for="userPass">Kata Laluan</label>
+                        <input type="password" id="userPass" placeholder="••••••••" required>
+                    </div>
+                    <button type="submit" class="btn-submit">Log Masuk</button>
+                </form>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- JavaScript Luaran -->
+    <script src="script.js"></script>
+</body>
+</html>
