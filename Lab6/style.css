@@ -1,0 +1,336 @@
+@import url('https://googleapis.com');
+
+:root {
+    --espresso: #2c1e16;
+    --roast: #4a3326;
+    --caramel: #9c6644;
+    --latte: #ddb892;
+    --sand: #ede0d4;
+    --cream: #faf6f0;
+    --text-dark: #231710;
+    --text-muted: #7f5539;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #e6d5c3;
+    background-image: radial-gradient(#cbb299 1px, transparent 1px);
+    background-size: 24px 24px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    color: var(--text-dark);
+}
+
+/* Split-Screen Container */
+.app-wrapper {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    width: 100%;
+    max-width: 920px;
+    min-height: 540px;
+    background-color: var(--cream);
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(44, 30, 22, 0.35);
+    border: 1px solid rgba(156, 102, 68, 0.25);
+}
+
+/* Left Panel (Header) */
+.side-panel {
+    background: linear-gradient(160deg, var(--espresso) 0%, var(--roast) 100%);
+    color: var(--cream);
+    padding: 36px 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.brand-tag {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 6px 12px;
+    border-radius: 50px;
+    background: rgba(221, 184, 146, 0.15);
+    color: var(--latte);
+    border: 1px solid rgba(221, 184, 146, 0.3);
+    margin-bottom: 20px;
+}
+
+.side-panel h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    line-height: 1.15;
+    margin-bottom: 14px;
+    color: #fffdf9;
+}
+
+.side-panel h1 span {
+    font-style: italic;
+    color: var(--latte);
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #d5c3b3;
+    margin-bottom: auto;
+}
+
+/* Timer & Progress Card inside Sidebar */
+.status-card {
+    background: rgba(255, 253, 249, 0.07);
+    border: 1px solid rgba(221, 184, 146, 0.2);
+    border-radius: 18px;
+    padding: 20px;
+    margin-top: 24px;
+    backdrop-filter: blur(6px);
+}
+
+.timer-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(221, 184, 146, 0.15);
+}
+
+.timer-box .label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--latte);
+}
+
+#timer {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #ffccd5;
+    background: rgba(198, 40, 40, 0.25);
+    padding: 4px 12px;
+    border-radius: 10px;
+}
+
+.progress-info {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--sand);
+    margin-bottom: 8px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    height: 100%;
+    width: 20%;
+    background: linear-gradient(90deg, var(--caramel), var(--latte));
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+/* Right Panel (Main Quiz) */
+.main-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--cream);
+}
+
+#quiz-section {
+    padding: 40px 42px 24px;
+}
+
+.question-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--caramel);
+    margin-bottom: 10px;
+}
+
+#question-text {
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.45;
+    color: var(--espresso);
+    margin-bottom: 26px;
+}
+
+/* Option Cards with Custom A, B, C, D Letters */
+.options-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.option-label {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    background-color: #ffffff;
+    border: 2px solid var(--sand);
+    border-radius: 14px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.98rem;
+    transition: all 0.2s ease;
+}
+
+.option-label input[type="radio"] {
+    display: none;
+}
+
+.option-key {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background-color: var(--sand);
+    color: var(--roast);
+    font-weight: 700;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+}
+
+.option-label:hover {
+    border-color: var(--caramel);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(156, 102, 68, 0.1);
+}
+
+.option-label:has(input:checked) {
+    border-color: var(--espresso);
+    background-color: #f5ebe0;
+    font-weight: 600;
+}
+
+.option-label:has(input:checked) .option-key {
+    background-color: var(--espresso);
+    color: #ffffff;
+}
+
+/* Feedback Banner */
+.feedback {
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.feedback:empty {
+    display: none;
+}
+
+.correct {
+    background-color: #e9f5db;
+    color: #2b5919;
+    border: 1px solid #b5c99a;
+}
+
+.incorrect {
+    background-color: #ffe5e5;
+    color: #9e2a2b;
+    border: 1px solid #f4acb7;
+}
+
+/* Buttons */
+.controls {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    padding: 14px 26px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#submit-btn {
+    background-color: var(--espresso);
+    color: #ffffff;
+}
+
+#submit-btn:hover {
+    background-color: var(--caramel);
+    transform: translateY(-2px);
+}
+
+#next-btn {
+    background-color: var(--caramel);
+    color: #ffffff;
+}
+
+#next-btn:hover {
+    background-color: var(--espresso);
+    transform: translateY(-2px);
+}
+
+#restart-btn {
+    background-color: var(--roast);
+    color: #ffffff;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 42px;
+    background-color: #f3e9dc;
+    border-top: 1px solid var(--sand);
+}
+
+.footer-note {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+#score-display {
+    background-color: var(--espresso);
+    color: var(--latte);
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 768px) {
+    .app-wrapper {
+        grid-template-columns: 1fr;
+    }
+    #quiz-section, footer {
+        padding: 24px;
+    }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Dev Studio Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <!-- Left Panel: Header, Timer & Progress -->
+        <header class="side-panel">
+            <div class="brand-tag">LAB EXERCISE 06</div>
+            <h1>Web Dev<br><span>Mastery Quiz</span></h1>
+            <p class="subtitle">Test your core knowledge in HTML, CSS & JavaScript.</p>
+
+            <div class="status-card">
+                <div class="timer-box">
+                    <span class="label">TIME REMAINING</span>
+                    <span id="timer">15s</span>
+                </div>
+                <div class="progress-wrapper">
+                    <div class="progress-info">
+                        <span id="question-number">Question 1 of 5</span>
+                    </div>
+                    <div class="progress-track">
+                        <div id="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Right Panel: Main Quiz Area & Footer -->
+        <main class="main-panel">
+            <section id="quiz-section">
+                <div class="question-badge">CHALLENGE</div>
+                <h2 id="question-text">Question goes here...</h2>
+                
+                <div id="options-container" class="options-grid"></div>
+
+                <!-- Real-time Feedback -->
+                <section id="feedback-section" class="feedback"></section>
+
+                <!-- Action Buttons -->
+                <div class="controls">
+                    <button id="submit-btn" onclick="checkAnswer()">Check Answer</button>
+                    <button id="next-btn" onclick="nextQuestion()" style="display: none;">Next Question &rarr;</button>
+                    <button id="restart-btn" onclick="startQuiz()" style="display: none;">Play Again &#8635;</button>
+                </div>
+            </section>
+
+            <footer>
+                <span class="footer-note">Interactive Assessment</span>
+                <p id="score-display">Score: 0 / 5</p>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
