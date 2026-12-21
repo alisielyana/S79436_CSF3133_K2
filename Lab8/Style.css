@@ -1,0 +1,356 @@
+/* ==========================================================================
+   FUTURETECH SOLUTIONS - CUSTOM GLASSMORPHISM THEME
+   Lab Exercise 8: Responsive Business Website
+   ========================================================================== */
+
+:root {
+  --ft-bg-dark: #060a13;
+  --ft-glass-surface: rgba(255, 255, 255, 0.04);
+  --ft-glass-border: rgba(255, 255, 255, 0.12);
+  --ft-cyan: #2ce8ff;
+  --ft-cyan-glow: rgba(44, 232, 255, 0.35);
+  --ft-purple: #7b61ff;
+  --ft-slate: #94a3b8;
+}
+
+
+/* ==========================================================================
+   GLOBAL STYLES
+   ========================================================================== */
+
+body {
+  background-color: var(--ft-bg-dark);
+  color: #f8fafc;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.fw-extrabold {
+  font-weight: 800;
+}
+
+.text-cyan {
+  color: var(--ft-cyan);
+}
+
+.text-slate {
+  color: var(--ft-slate);
+}
+
+.border-white-10 {
+  border-color: var(--ft-glass-border);
+}
+
+
+/* ==========================================================================
+   NAVIGATION BAR & BRAND LOGO
+   ========================================================================== */
+
+.glass-nav {
+  background-color: rgba(6, 10, 19, 0.95);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  min-height: 76px;
+  padding: 0.65rem 0;
+}
+
+.glass-nav > .container {
+  width: calc(100% - 48px);
+  max-width: 1640px;
+}
+
+.glass-nav .navbar-brand {
+  font-size: 1.75rem !important;
+  letter-spacing: -0.6px;
+  white-space: nowrap;
+}
+
+.brand-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(
+    135deg,
+    #2ce8ff 0%,
+    #6366f1 55%,
+    #8b5cf6 100%
+  );
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #060a13;
+  font-size: 1.25rem;
+  box-shadow: 0 0 18px rgba(44, 232, 255, 0.25);
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #38bdf8, #818cf8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-nav .nav-link {
+  color: #e2e8f0;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.glass-nav .nav-link:hover,
+.glass-nav .nav-link.active {
+  color: var(--ft-cyan);
+}
+
+
+/* ==========================================================================
+   DESKTOP NAVBAR LAYOUT
+   ========================================================================== */
+
+@media (min-width: 992px) {
+
+  .glass-nav .navbar-collapse {
+    position: relative;
+    display: flex !important;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  /* Center navigation links */
+
+  .glass-nav .navbar-nav {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    flex-direction: row;
+    align-items: center;
+
+    gap: 1.35rem !important;
+    margin: 0 !important;
+
+    white-space: nowrap;
+  }
+
+  .glass-nav .nav-link {
+    padding: 0.5rem 0.35rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+
+  /* Free Audit button on the right */
+
+  .glass-nav .navbar-collapse > .btn-glow {
+    margin-left: auto;
+    padding: 0.65rem 1.75rem !important;
+    font-size: 1.05rem;
+  }
+
+}
+
+
+/* ==========================================================================
+   MOBILE & TABLET NAVBAR
+   ========================================================================== */
+
+@media (max-width: 991.98px) {
+
+  .glass-nav > .container {
+    width: calc(100% - 32px);
+  }
+
+  .glass-nav .navbar-collapse {
+    padding-top: 0.75rem;
+  }
+
+  .glass-nav .navbar-nav {
+    gap: 0.25rem;
+  }
+
+  .glass-nav .navbar-collapse > .btn-glow {
+    display: inline-block;
+    margin: 0.5rem 0 0.75rem;
+  }
+
+}
+
+@media (max-width: 575.98px) {
+
+  .glass-nav .navbar-brand {
+    font-size: 1.45rem !important;
+  }
+
+  .glass-nav .brand-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+}
+
+
+/* ==========================================================================
+   BUTTONS & BADGES
+   ========================================================================== */
+
+.btn-glow {
+  background: linear-gradient(90deg, #22d3ee 0%, #38bdf8 100%);
+  color: #040811;
+  border: none;
+  box-shadow: 0 0 20px var(--ft-cyan-glow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-glow:hover {
+  color: #040811;
+  transform: translateY(-2px);
+  box-shadow: 0 0 28px rgba(44, 232, 255, 0.55);
+}
+
+.btn-glass {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(44, 232, 255, 0.35);
+  color: var(--ft-cyan);
+  transition: all 0.2s ease;
+}
+
+.btn-glass:hover,
+.btn-glass.active-filter {
+  background-color: rgba(44, 232, 255, 0.16);
+  border-color: var(--ft-cyan);
+  color: #ffffff;
+}
+
+.bg-gradient-bar {
+  background: linear-gradient(90deg, #2ce8ff 0%, #818cf8 100%);
+}
+
+
+/* ==========================================================================
+   HERO BANNER & GLASSMORPHISM CARDS
+   ========================================================================== */
+
+.page-banner {
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(123, 97, 255, 0.15),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 15% 75%,
+      rgba(44, 232, 255, 0.12),
+      transparent 45%
+    );
+}
+
+.glass-card {
+  background-color: var(--ft-glass-surface);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--ft-glass-border);
+  border-radius: 18px;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-6px);
+  border-color: rgba(44, 232, 255, 0.4);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.5);
+}
+
+.featured-tier {
+  border-color: rgba(44, 232, 255, 0.45);
+  box-shadow: 0 0 30px rgba(44, 232, 255, 0.08);
+}
+
+.service-thumb {
+  height: 175px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--ft-glass-border);
+}
+
+.hero-image {
+  border-radius: 20px;
+  border: 1px solid var(--ft-glass-border);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  object-fit: cover;
+}
+
+
+/* ==========================================================================
+   ACCORDION
+   ========================================================================== */
+
+.glass-accordion .accordion-item {
+  background-color: var(--ft-glass-surface);
+  border: 1px solid var(--ft-glass-border);
+  color: #f8fafc;
+}
+
+.glass-accordion .accordion-button {
+  background-color: rgba(15, 23, 42, 0.7);
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.glass-accordion .accordion-button:not(.collapsed) {
+  color: var(--ft-cyan);
+  background-color: rgba(44, 232, 255, 0.08);
+}
+
+.glass-accordion .accordion-button::after {
+  filter: invert(1);
+}
+
+
+/* ==========================================================================
+   MODAL
+   ========================================================================== */
+
+.glass-modal {
+  background-color: #0b111e;
+  border: 1px solid rgba(44, 232, 255, 0.35);
+  border-radius: 20px;
+}
+
+
+/* ==========================================================================
+   FORMS
+   ========================================================================== */
+
+.form-control-dark,
+.form-select-dark {
+  background-color: rgba(15, 23, 42, 0.85);
+  border: 1px solid var(--ft-glass-border);
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+}
+
+.form-control-dark:focus,
+.form-select-dark:focus {
+  background-color: rgba(15, 23, 42, 0.95);
+  color: #ffffff;
+  border-color: var(--ft-cyan);
+  box-shadow: 0 0 0 3px rgba(44, 232, 255, 0.15);
+}
+
+.form-control-dark::placeholder {
+  color: #64748b;
+}
+
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+
+.glass-footer {
+  background-color: rgba(6, 10, 19, 0.96);
+  border-top: 1px solid var(--ft-glass-border);
+}
+
+.glass-footer .nav-link:hover {
+  color: var(--ft-cyan);
+}
