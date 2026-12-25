@@ -1,0 +1,122 @@
+/* Page Base Styling */
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #FBF7F0;
+    color: #2C2C2C;
+    margin: 0;
+    padding: 0;
+}
+
+/* 1. Header with Background Image */
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url("header-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+header h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.5em;
+    margin: 0 0 8px 0;
+}
+
+header p {
+    margin: 0;
+    font-size: 1.05em;
+}
+
+/* 2. Horizontal Navigation Bar */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+}
+
+nav li {
+    float: left;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav li a:hover {
+    background-color: #111;
+}
+
+nav li a.active {
+    background-color: #E67E22;
+    color: white;
+}
+
+/* 3. Content Layout & Typography */
+main {
+    width: 90%;
+    max-width: 980px;
+    margin: 20px auto;
+}
+
+section p {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* 5. Styled Table */
+.table-box {
+    border: 1px solid #E67E22;
+    padding: 8px;
+    background-color: white;
+    overflow-x: auto;
+}
+
+#menu-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+#menu-table th,
+#menu-table td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+#menu-table th {
+    background-color: #E67E22;
+    color: white;
+    text-transform: uppercase;
+    font-family: 'Poppins', sans-serif;
+}
+
+#menu-table tr:nth-child(even) {
+    background-color: #F2F2F2;
+}
+
+#menu-table tbody tr:hover {
+    background-color: #FDEBD0;
+}
+
+#menu-table .price-col {
+    text-align: right;
+}
+
+/* 6. Footer */
+footer {
+    background-color: #EFE6D8;
+    color: #2C2C2C;
+    text-align: center;
+    padding: 18px;
+    margin-top: 35px;
+    font-size: 0.9em;
+}
