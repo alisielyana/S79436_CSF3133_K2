@@ -1,0 +1,206 @@
+/* Page Base & Typography */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FAF6F0;
+    color: #3E2723;
+    line-height: 1.6;
+}
+
+/* Header Banner */
+header {
+    background-color: #3E2723;
+    color: #FFF8E7;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 4px solid #D4A373;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2em;
+    letter-spacing: 2px;
+}
+
+/* General Link States (LVHA Order) */
+a:link {
+    color: #8D4925;
+}
+
+a:visited {
+    color: #5D4037;
+}
+
+a:hover {
+    color: #D35400;
+}
+
+a:active {
+    color: #C0392B;
+}
+
+/* Navigation Bar Styling */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #5D4037;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li a {
+    display: block;
+    background-color: #5D4037;
+    padding: 14px 22px;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Navigation Bar Link States (LVHA Order) */
+nav ul li a:link {
+    color: #FFF8E7;
+}
+
+nav ul li a:visited {
+    color: #E6CCB2;
+}
+
+nav ul li a:hover {
+    background-color: #D4A373;
+    color: #2C1A12;
+}
+
+nav ul li a:active {
+    background-color: #A0522D;
+    color: #FFFFFF;
+}
+
+/* Main Content Sections */
+section {
+    width: 85%;
+    max-width: 800px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #FFFFFF;
+    border: 1px solid #E6CCB2;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #4E342E;
+    border-bottom: 2px solid #D4A373;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+/* Menu Item Cards */
+.item {
+    background-color: #FFFDF9;
+    border-left: 5px solid #A0522D;
+    border-top: 1px solid #EFE6DD;
+    border-right: 1px solid #EFE6DD;
+    border-bottom: 1px solid #EFE6DD;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.item h3 {
+    margin: 0 0 6px 0;
+    color: #3E2723;
+}
+
+/* Old Price Line-Through Styling */
+.old-price {
+    text-decoration: line-through;
+    color: #9E9E9E;
+    margin-right: 10px;
+}
+
+/* Responsive Video & Figure */
+figure {
+    margin: 0;
+    text-align: center;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 3px solid #D4A373;
+}
+
+figcaption {
+    margin-top: 10px;
+    font-style: italic;
+    color: #6D4C41;
+}
+
+/* Feedback Form Styling */
+.feedback-form {
+    background-color: #FDF8F2;
+    padding: 25px;
+    border: 1px solid #D4A373;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.feedback-form input[type="text"],
+.feedback-form input[type="email"] {
+    width: 95%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #BCAAA4;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+}
+
+.feedback-form button {
+    background-color: #5D4037;
+    color: #FFF8E7;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.feedback-form button:hover {
+    background-color: #D4A373;
+    color: #2C1A12;
+}
+
+/* Footer Section */
+footer {
+    background-color: #3E2723;
+    color: #FFF8E7;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-top: 4px solid #D4A373;
+}
+
+footer p {
+    color: #FFF8E7;
+    text-align: center;
+    margin: 0 0 8px 0;
+}
+
+footer a:link,
+footer a:visited {
+    color: #D4A373;
+}
+
+footer a:hover {
+    color: #FFFFFF;
+}
