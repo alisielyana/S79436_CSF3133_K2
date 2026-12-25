@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FSKM CodeFest 2026 - Faculty Event Page</title>
+</head>
+<body>
+
+    <!-- Header Section: Event Title and Tagline -->
+    <header>
+        <h1>FSKM CodeFest 2026</h1>
+        <p>Empowering Future Innovators Through Code, Collaboration, and Creativity</p>
+    </header>
+
+    <!-- Navigation Bar: Internal Anchor Links -->
+    <nav>
+        <a href="#about">About the Event</a> |
+        <a href="#schedule">Event Schedule</a> |
+        <a href="#register">Registration</a>
+    </nav>
+
+    <hr>
+
+    <main>
+        <!-- Section 1: About the Event -->
+        <section id="about">
+            <h2>About the Event</h2>
+            <p>
+                Join us on <strong>15 November 2026</strong> at the Faculty of Computer Science and Mathematics (FSKM), Universiti Malaysia Terengganu, for a full-day hackathon and technology workshop designed for undergraduate students.
+            </p>
+
+            <!-- Article 1: Featured Speaker -->
+            <article>
+                <h3>Keynote Speaker: Ts. Dr. Tengku Daniel bin Suhaili</h3>
+                <p>
+                    Senior AI Researcher and FSKM Alumni who will share real-world insights on building scalable cloud applications and ethical artificial intelligence systems in Malaysia.
+                </p>
+            </article>
+
+            <!-- Article 2: Highlight Activity -->
+            <article>
+                <h3>Highlight Activity: 6-Hour Rapid Web &amp; App Challenge</h3>
+                <p>
+                    Compete in teams or individually to build a working prototype addressing coastal sustainability and smart campus solutions, with exciting prizes for the top three teams.
+                </p>
+            </article>
+        </section>
+
+        <hr>
+
+        <!-- Section 2: Event Schedule Table -->
+        <section id="schedule">
+            <h2>Event Schedule</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Activity</th>
+                        <th>Venue</th>
+                        <th>Person in Charge</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>08:30 AM - 09:30 AM</td>
+                        <td>Registration &amp; Welcome Breakfast</td>
+                        <td>FSKM Main Foyer</td>
+                        <td>Dr. Raja Hasnita</td>
+                    </tr>
+                    <tr>
+                        <td>09:30 AM - 11:00 AM</td>
+                        <td>Opening Ceremony &amp; Keynote Talk</td>
+                        <td rowspan="2">Auditorium Al-Khawarizmi</td>
+                        <td>Ts. Dr. Tengku Daniel</td>
+                    </tr>
+                    <tr>
+                        <td>11:00 AM - 01:00 PM</td>
+                        <td>Hands-On Web Development Workshop</td>
+                        <td>Dr. Azlan</td>
+                    </tr>
+                    <tr>
+                        <td>01:00 PM - 02:00 PM</td>
+                        <td colspan="3">Lunch Break &amp; Networking Session</td>
+                    </tr>
+                    <tr>
+                        <td>02:00 PM - 05:00 PM</td>
+                        <td>Rapid Prototyping Hackathon</td>
+                        <td rowspan="2">Computer Lab 1 &amp; 2</td>
+                        <td>Dr. Hasma Ellysa</td>
+                    </tr>
+                    <tr>
+                        <td>05:00 PM - 06:00 PM</td>
+                        <td>Project Pitching, Judging &amp; Prize Giving</td>
+                        <td>Panel of Judges</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Section 3: Student Registration Form -->
+        <section id="register">
+            <h2>Registration Form</h2>
+            <form action="register.html" method="post">
+                <!-- Text Inputs with Matching Labels -->
+                <p>
+                    <label for="fullname">Full Name:</label><br>
+                    <input type="text" id="fullname" name="fullname" required>
+                </p>
+                <p>
+                    <label for="matric">Matric Number:</label><br>
+                    <input type="text" id="matric" name="matric" required>
+                </p>
+                <p>
+                    <label for="email">E-mail Address:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <!-- Grouped Radio Buttons for Year of Study -->
+                <p>
+                    Year of Study:<br>
+                    <input type="radio" id="year1" name="year_of_study" value="Year 1" required>
+                    <label for="year1">Year 1</label><br>
+
+                    <input type="radio" id="year2" name="year_of_study" value="Year 2">
+                    <label for="year2">Year 2</label><br>
+
+                    <input type="radio" id="year3" name="year_of_study" value="Year 3">
+                    <label for="year3">Year 3</label><br>
+
+                    <input type="radio" id="year4" name="year_of_study" value="Year 4">
+                    <label for="year4">Year 4</label>
+                </p>
+
+                <!-- Checkboxes for Sessions (3 Choices) -->
+                <p>
+                    Sessions to Join (Select all that apply):<br>
+                    <input type="checkbox" id="session1" name="sessions[]" value="Keynote Talk">
+                    <label for="session1">Keynote Talk (09:30 AM)</label><br>
+
+                    <input type="checkbox" id="session2" name="sessions[]" value="Web Workshop">
+                    <label for="session2">Hands-On Web Development Workshop (11:00 AM)</label><br>
+
+                    <input type="checkbox" id="session3" name="sessions[]" value="Hackathon">
+                    <label for="session3">Rapid Prototyping Hackathon (02:00 PM)</label>
+                </p>
+
+                <!-- Drop-down List for Programme (4 Options) -->
+                <p>
+                    <label for="programme">Programme:</label><br>
+                    <select id="programme" name="programme" required>
+                        <option value="">-- Select Your Programme --</option>
+                        <option value="Software Engineering">Bachelor of Computer Science (Software Engineering)</option>
+                        <option value="Mobile Computing">Bachelor of Computer Science (Mobile Computing)</option>
+                        <option value="Data Analytics">Bachelor of Science (Data Analytics)</option>
+                        <option value="Computational Mathematics">Bachelor of Science (Computational Mathematics)</option>
+                    </select>
+                </p>
+
+                <!-- Submit Button -->
+                <p>
+                    <input type="submit" value="Register Now">
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>Organised by Faculty of Computer Science and Mathematics (FSKM), UMT.</p>
+        <p>&copy; 2026 FSKM Event Committee. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
