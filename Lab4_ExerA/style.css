@@ -1,0 +1,157 @@
+/* Tetapan Asas Halaman */
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f2;
+    color: #1f2d27;
+    line-height: 1.6;
+}
+
+/* Gaya Bar Navigasi */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #2d6a4f;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 24px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    background-color: #f4e285;
+    color: #1b4332;
+}
+
+/* Susun Atur Seksyen & Lebar Responsif */
+#destinations, #video, #trip {
+    width: 90%;
+    max-width: 880px;
+    margin: 28px auto;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #cde0d5;
+    border-radius: 10px;
+}
+
+/* Kad Destinasi Penyu & Harga */
+.turtle-card {
+    background-color: #edf6f0;
+    border-left: 6px solid #2d6a4f;
+    border-radius: 5px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #7a8a82;
+    margin-right: 8px;
+}
+
+.new-price {
+    font-weight: bold;
+    color: #c8553d;
+    font-size: 1.15em;
+}
+
+.seat-meter {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #fcf8e3;
+    border: 1px solid #e6d598;
+    border-radius: 6px;
+}
+
+/* Video Responsif */
+.video-box {
+    text-align: center;
+    margin: 0;
+}
+
+video {
+    width: 320px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 3px solid #2d6a4f;
+}
+
+figcaption {
+    font-style: italic;
+    margin-top: 10px;
+    color: #4a5d54;
+}
+
+/* Gaya Borang Pendaftaran */
+.trip-form {
+    background-color: #f2f8f4;
+    padding: 22px;
+    border: 2px solid #40916c;
+    border-radius: 8px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.trip-form input[type="text"],
+.trip-form input[type="email"] {
+    width: 95%;
+    padding: 9px;
+    margin-top: 5px;
+    border: 1px solid #b7cfc1;
+    border-radius: 4px;
+}
+
+.btn-eco {
+    background-color: #1b4332;
+    color: #f4e285;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1em;
+}
+
+.btn-eco:hover {
+    background-color: #40916c;
+    color: #ffffff;
+}
+
+/* Keadaan Pautan Interaktif (Susunan LVHA) */
+footer a:link {
+    color: #f4e285;
+}
+
+footer a:visited {
+    color: #b7e4c7;
+}
+
+footer a:hover {
+    color: #ff9f1c;
+}
+
+footer a:active {
+    color: #ff595e;
+}
+
+/* Gaya Bahagian Kaki (Footer) */
+footer {
+    text-align: center;
+    padding: 22px;
+    background-color: #1b4332;
+    color: #ffffff;
+    margin-top: 35px;
+}

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terengganu Turtle Trail – Eco-Tourism &amp; Conservation</title>
+    
+    <!-- Pautan ke fail CSS luaran -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- CSS Dalaman (Internal CSS) khusus untuk halaman ini -->
+    <style>
+        header {
+            background-color: #1b4332;
+            color: #f4e285;
+            text-align: center;
+            padding: 35px 20px;
+            border-bottom: 5px solid #52b788;
+        }
+        h1 {
+            text-decoration: overline;
+            letter-spacing: 1.5px;
+            margin-bottom: 8px;
+        }
+        h2 {
+            text-decoration: underline;
+            color: #1b4332;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bahagian Kepala (Header) -->
+    <header>
+        <h1>Terengganu Turtle Trail</h1>
+        <p>Explore Coastal Sanctuaries &amp; Protect Our Marine Heritage</p>
+    </header>
+
+    <!-- Bar Navigasi -->
+    <nav>
+        <ul>
+            <li><a href="#destinations">Sanctuaries</a></li>
+            <li><a href="#video">Turtle Story</a></li>
+            <li><a href="#trip">Join Eco-Trip</a></li>
+        </ul>
+    </nav>
+
+    <!-- Bahagian Destinasi Penyu -->
+    <section id="destinations">
+        <h2>Turtle Conservation &amp; Island Packages</h2>
+        
+        <article class="turtle-card">
+            <h3>Pulau Redang SEATRU Turtle Lab</h3>
+            <p>Join marine researchers at Chagar Hutang to learn about Green and Hawksbill sea turtle nesting and hatchling release.</p>
+            <p>Student Promo: <span class="old-price">RM 340</span> <span class="new-price">RM 220</span></p>
+        </article>
+
+        <article class="turtle-card">
+            <h3>Rantau Abang Turtle Information Centre</h3>
+            <p>Discover the history of the iconic Leatherback turtles and enjoy a guided evening coastal walk in Dungun.</p>
+            <p>Student Promo: <span class="old-price">RM 110</span> <span class="new-price">RM 65</span></p>
+        </article>
+
+        <article class="turtle-card">
+            <h3>Pulau Kapas Reef &amp; Turtle Snorkelling</h3>
+            <p>Swim alongside wild sea turtles in shallow coral gardens just a short boat ride from Marang jetty.</p>
+            <p>Student Promo: <span class="old-price">RM 160</span> <span class="new-price">RM 99</span></p>
+        </article>
+
+        <!-- Meter Kapasiti Tempat Duduk -->
+        <div class="seat-meter">
+            <label for="seats"><strong>Eco-Trip Seats Filled (30 / 40 seats):</strong></label><br>
+            <meter id="seats" min="0" max="40" value="30">30 out of 40 seats booked</meter>
+        </div>
+    </section>
+
+    <!-- Bahagian Video Promosi -->
+    <section id="video">
+    <h2>Terengganu Turtle Sanctuaries Highlight</h2>
+    <figure class="video-box">
+        <video width="320" height="560" controls>
+            <source src="Penyu.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <figcaption>Explore sea turtle conservation centres in Rantau Abang, Ma'daerah, and Pantai Teluk Mak Nik.</figcaption>
+    </figure>
+    </section>
+
+    <!-- Bahagian Borang Pendaftaran -->
+    <section id="trip">
+        <h2>Register for the Turtle Eco-Trip</h2>
+        <form class="trip-form" action="#" method="post">
+            <p>
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+            </p>
+
+            <p>
+                <label for="email">E-mail Address:</label><br>
+                <input type="email" id="email" name="email" placeholder="name@ocean.umt.edu.my" required>
+            </p>
+
+            <p>
+                <strong>Traveller Type:</strong><br>
+                <input type="radio" id="student" name="traveller" value="Student" checked>
+                <label for="student">Student</label>
+                <input type="radio" id="staff" name="traveller" value="Staff">
+                <label for="staff">Staff</label>
+                <input type="radio" id="public" name="traveller" value="Public">
+                <label for="public">Public</label>
+            </p>
+
+            <p>
+                <strong>Interests:</strong><br>
+                <input type="checkbox" id="islands" name="interests" value="Islands">
+                <label for="islands">Islands</label>
+                <input type="checkbox" id="food" name="interests" value="Food">
+                <label for="food">Food</label>
+                <input type="checkbox" id="culture" name="interests" value="Culture">
+                <label for="culture">Culture</label>
+                <input type="checkbox" id="nature" name="interests" value="Nature">
+                <label for="nature">Nature</label>
+            </p>
+
+            <p>
+                <input type="submit" value="Join Turtle Trip" class="btn-eco">
+            </p>
+        </form>
+    </section>
+
+    <!-- Bahagian Kaki (Footer) -->
+    <footer>
+        <p>&copy; 2026 Terengganu Turtle Trail Eco-Tourism</p>
+        <address>
+            For sanctuary visits &amp; bookings, email: <a href="mailto:turtletrail@terengganu.gov.my">turtletrail@terengganu.gov.my</a>
+        </address>
+    </footer>
+
+</body>
+</html>
