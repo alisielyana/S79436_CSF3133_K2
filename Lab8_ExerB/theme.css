@@ -1,0 +1,598 @@
+/* =========================================
+   1. ROOT VARIABLES
+========================================= */
+
+:root {
+    --bs-primary: #7138e8;
+    --bs-primary-rgb: 113, 56, 232;
+    --bs-body-font-family: 'Poppins', sans-serif;
+    --bs-body-color: #282044;
+
+    --brand-purple: #7138e8;
+    --brand-dark: #241052;
+    --brand-yellow: #ffca28;
+    --brand-pink: #ff6b9d;
+}
+
+
+/* =========================================
+   2. GENERAL STYLING
+========================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #282044;
+    background-color: #f1eaff;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+p {
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   3. NAVIGATION BAR
+========================================= */
+
+.navbar {
+    background: linear-gradient(
+        90deg,
+        #351078,
+        #7138e8,
+        #5424b9
+    );
+
+    padding: 14px 0;
+
+    box-shadow: 0 4px 15px rgba(30, 10, 70, .25);
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.brand-icon {
+    color: #ffca28;
+}
+
+.nav-link {
+    color: #eee5ff !important;
+    font-weight: 500;
+    margin: 0 8px;
+    transition: .3s;
+}
+
+.nav-link:hover {
+    color: #ffca28 !important;
+}
+
+.nav-link.active {
+    color: #ffca28 !important;
+    border-bottom: 2px solid #ffca28;
+}
+
+.navbar-toggler {
+    border-color: rgba(255,255,255,.5);
+}
+
+.cart-button {
+    background: #ffca28;
+    color: #351078;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 700;
+}
+
+.cart-button:hover {
+    background: #ffe082;
+    color: #351078;
+}
+
+.cart-button .badge {
+    background: #ff6b9d;
+    color: white;
+}
+
+
+/* =========================================
+   4. HERO SECTION
+========================================= */
+
+.hero-section {
+    min-height: 480px;
+
+    display: flex;
+    align-items: center;
+
+    color: white;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(36, 16, 82, .96) 0%,
+            rgba(76, 35, 145, .85) 48%,
+            rgba(76, 35, 145, .25) 100%
+        ),
+        url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 70px 0;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-label {
+    display: inline-block;
+
+    color: #ffca28;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    margin-bottom: 18px;
+}
+
+.hero-section h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 800;
+    line-height: 1.3;
+
+    text-shadow: 0 3px 10px rgba(0,0,0,.4);
+}
+
+.hero-section h1 span {
+    color: #ffca28;
+}
+
+.hero-section p {
+    color: #f2eaff;
+    max-width: 500px;
+}
+
+.delivery-text {
+    font-size: 14px;
+    color: #ffca28 !important;
+}
+
+.shop-button {
+    background: #ffca28;
+    color: #351078;
+    border: none;
+
+    border-radius: 8px;
+    padding: 13px 28px;
+
+    font-weight: 700;
+    transition: .3s;
+}
+
+.shop-button:hover {
+    background: #ff9f1c;
+    color: #351078;
+    transform: translateY(-3px);
+}
+
+
+/* Hero image */
+
+.hero-image-column {
+    position: relative;
+}
+
+.hero-image-box {
+    position: relative;
+    max-width: 480px;
+    margin: auto;
+
+    border: 8px solid rgba(255,255,255,.15);
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 35px rgba(0,0,0,.3);
+}
+
+.hero-image {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    display: block;
+}
+
+.floating-label {
+    position: absolute;
+    bottom: 18px;
+    right: 18px;
+
+    background: #ffca28;
+    color: #351078;
+
+    padding: 10px 18px;
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   5. PRODUCTS SECTION
+========================================= */
+
+.products-section {
+    background: linear-gradient(
+        135deg,
+        #f1eaff,
+        #e0d0ff,
+        #fce4ec
+    );
+}
+
+.section-heading h2,
+.contact-heading h2 {
+    color: #351078;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.section-label {
+    color: #8b45e8;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   6. PRODUCT CARDS
+========================================= */
+
+.product-card {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+
+    background: #fff !important;
+
+    box-shadow: 0 7px 20px rgba(62, 33, 112, .12);
+
+    transition: transform .3s, box-shadow .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 30px rgba(62, 33, 112, .2);
+}
+
+
+/* Product image */
+
+.product-image-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.product-image {
+    display: block;
+
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+
+    transition: transform .4s;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.07);
+}
+
+
+/* Product badges */
+
+.product-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+
+    background: #ffca28;
+    color: #351078;
+
+    padding: 7px 13px;
+    border-radius: 30px;
+
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.badge-orange {
+    background: #ff8a65;
+    color: white;
+}
+
+.badge-blue {
+    background: #42a5f5;
+    color: white;
+}
+
+
+/* Product information */
+
+.product-card .card-body {
+    padding: 22px;
+}
+
+.product-card .card-title {
+    color: #351078;
+    font-family: 'Poppins', sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.product-card .card-text {
+    color: #746b83;
+    font-size: 13px;
+}
+
+.product-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.product-price {
+    color: #7138e8;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+
+/* Add to Cart buttons */
+
+.btn-primary {
+    background: #7138e8;
+    border-color: #7138e8;
+
+    border-radius: 8px;
+    padding: 9px 15px;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.btn-primary:hover {
+    background: #5424b9;
+    border-color: #5424b9;
+}
+
+
+/* =========================================
+   7. CONTACT SECTION
+========================================= */
+
+.contact-section {
+    background: linear-gradient(
+        135deg,
+        #7138e8,
+        #a15bea,
+        #5424b9
+    );
+}
+
+.contact-heading h2 {
+    color: white;
+}
+
+.contact-heading p {
+    color: #eee5ff;
+}
+
+.contact-heading .section-label {
+    color: #ffca28;
+}
+
+.contact-card {
+    background: #f4edff;
+    padding: 30px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 12px 30px rgba(30, 10, 70, .25);
+}
+
+.form-label {
+    color: #351078;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.form-control {
+    border: 2px solid #d8c6ff;
+    border-radius: 9px;
+    padding: 12px;
+}
+
+.form-control:focus {
+    border-color: #7138e8;
+
+    box-shadow: 0 0 0 .2rem rgba(113,56,232,.15);
+}
+
+
+/* =========================================
+   8. FOOTER
+========================================= */
+
+.site-footer {
+    background: #241052;
+    color: #e9ddff;
+    padding: 40px 0 20px;
+}
+
+.site-footer h4 {
+    color: #ffca28;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: #e9ddff;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #ffca28;
+}
+
+.site-footer hr {
+    border-color: rgba(255,255,255,.25);
+}
+
+.copyright {
+    font-size: 12px;
+    color: #cbbce5;
+}
+
+
+/* =========================================
+   9. SHOPPING CART MODAL
+========================================= */
+
+.modal-content {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.modal-header {
+    background: #7138e8;
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+.modal-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+
+    color: #351078;
+    font-size: 17px;
+}
+
+
+/* =========================================
+   10. TOAST NOTIFICATION
+========================================= */
+
+.toast {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.toast-header {
+    background: #7138e8;
+    color: white;
+}
+
+.toast-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+.toast-body {
+    background: #f1eaff;
+    color: #351078;
+}
+
+
+/* =========================================
+   11. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+        text-align: center;
+    }
+
+    .hero-section p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image-box {
+        margin-top: 40px;
+    }
+
+    .hero-image {
+        height: 260px;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .hero-section {
+        padding: 55px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 35px;
+    }
+
+    .hero-image {
+        height: 220px;
+    }
+
+    .section-heading h2,
+    .contact-heading h2 {
+        font-size: 26px;
+    }
+
+    .product-image {
+        height: 200px;
+    }
+
+    .contact-card {
+        padding: 20px;
+    }
+
+    .product-bottom {
+        flex-wrap: wrap;
+    }
+
+}
