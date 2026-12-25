@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <!-- Link external CSS -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!-- Error 1 (Line 8): .banner used position: static instead of position: relative -->
+    <!-- Error 2 (Line 12): .banner-text used rgb(0, 0, 0) instead of semi-transparent rgba(0, 0, 0, 0.5) -->
+    <!-- Error 3 (Line 39): getElementsByClassName("slides") did not match class="slide" -->
+    <!-- Error 4 (Line 45): slides[slideIndex] caused an out-of-bounds error (should be slides[slideIndex - 1]) -->
+    <!-- Error 5 (Line 46): setTimeout(showSlides(), 3000) invoked the function immediately instead of passing showSlides -->
+    <!-- Error 6 (Line 51): getElementById("Join") had wrong capitalization for id="join" -->
+    <!-- Error 7 (Line 52): Condition (progress <= 100) allowed progress to exceed 100% (should be progress < 100) -->
+    <!-- Error 8 (Line 54): style.width = progress was missing the "%" unit (should be progress + "%") -->
+    <!-- Error 9 (Line 58): querySelector("collapsible") missed the '.' class prefix (should be ".collapsible") -->
+    <!-- Error 10 (Line 61): Used assignment '=' instead of comparison '===' in if (panel.style.display === "block") -->
+
+    <!-- Fixed Vertical Side Navigation -->
+    <nav class="sidenav">
+        <div class="nav-brand">EcoKampus</div>
+        <a href="#top-banner">Banner</a>
+        <a href="#gallery">Highlights</a>
+        <a href="#registration">Volunteers</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- Main Page Content Wrapper -->
+    <main class="main-content">
+
+        <!-- Hero Banner Section -->
+        <header id="top-banner" class="banner">
+            <img src="cleaning.jpg" alt="Students cleaning the beach">
+            <div class="banner-text">
+                <span class="event-badge">UMT Green Initiative 2026</span>
+                <h1>EcoKampus Volunteer Day</h1>
+                <p>Together for a Cleaner Coastline &amp; Greener Campus</p>
+            </div>
+        </header>
+
+        <!-- Automatic Slideshow Gallery Section with Captions & Dots -->
+        <section id="gallery" class="card">
+            <h2>Event Highlights</h2>
+            <div class="slideshow-wrapper">
+                <div class="slide fade">
+                    <img src="clean up.jpg" alt="Beach clean-up">
+                    <div class="slide-caption">1 / 3 &mdash; Pantai Tok Jembal Coastal Clean-Up</div>
+                </div>
+                <div class="slide fade">
+                    <img src="planting.jpg" alt="Tree planting">
+                    <div class="slide-caption">2 / 3 &mdash; Campus Mangrove &amp; Tree Planting</div>
+                </div>
+                <div class="slide fade">
+                    <img src="recycling.jpg" alt="Recycling booth">
+                    <div class="slide-caption">3 / 3 &mdash; Zero-Waste &amp; Recycling Awareness Booth</div>
+                </div>
+            </div>
+            <div class="dots-container">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+        <!-- Volunteer Registration Progress Section -->
+        <section id="registration" class="card">
+            <div class="section-header">
+                <h2>Volunteer Registration Progress</h2>
+                <span id="slotCounter" class="slot-pill">0 / 10 Slots Filled</span>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="bar">0%</div>
+            </div>
+
+            <p id="statusMsg" class="status-text"></p>
+
+            <div class="btn-group">
+                <button id="join" type="button">Join as Volunteer</button>
+                <button id="resetBtn" type="button">Reset</button>
+            </div>
+        </section>
+
+        <!-- Frequently Asked Questions Section (3 Independent Items) -->
+        <section id="faq" class="card">
+            <h2>Frequently Asked Questions</h2>
+
+            <button class="collapsible" type="button">
+                <span>Who can join?</span>
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="content">
+                <p>All UMT students and staff are welcome to join EcoKampus Volunteer Day. No prior experience is required!</p>
+            </div>
+
+            <button class="collapsible" type="button">
+                <span>What should I bring on the event day?</span>
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="content">
+                <p>Please bring a reusable water bottle, sun protection, and wear comfortable covered shoes. Gloves and trash bags will be provided.</p>
+            </div>
+
+            <button class="collapsible" type="button">
+                <span>Will e-certificates and merit points be provided?</span>
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="content">
+                <p>Yes! All registered participants who complete the programme will receive an official e-certificate and UMT merit points.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 EcoKampus Club &bull; Universiti Malaysia Terengganu</p>
+        </footer>
+
+    </main>
+
+    <!-- Link external JavaScript -->
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
